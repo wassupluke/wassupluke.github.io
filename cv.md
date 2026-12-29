@@ -4,7 +4,7 @@
 
 <!-- ## About
 
-Critical care nurse with seven years of ICU experience in high-acuity environments across the United States. Demonstrates a strong commitment to excellence in patient care, clinical education, quality control, workflow efficiency, and professional advancement through collaborative innovation. Actively pursuing advanced practice nursing with a focus on delivering safe, effective, efficient, evidence-based, and compassionate care at the highest level of clinical practice.
+Critical care nurse with seven years of Intensive Care Unit (ICU) experience in high-acuity environments across the United States. Demonstrates a strong commitment to excellence in patient care, clinical education, quality control, workflow efficiency, and professional advancement through collaborative innovation. Actively pursuing advanced practice nursing with a focus on delivering safe, effective, efficient, evidence-based, and compassionate care at the highest level of clinical practice.
 
 ## Specialized in
 
@@ -12,7 +12,7 @@ Care of critically ill patients from a wide range of surgical and medical specia
 
 ## Work History
 
-`June 2026 - Present` **Cardiac Medical ICU Registered Nurse (staff) NT7AB**  
+`June 2026 - Present` **Cardiac Medical Intensive Care Unit (ICU) Registered Nurse (staff) NT7AB**  
 *Mayo Clinic, St Marys Campus, Rochester, MN*
 
 `January 2026 - June 2026` **Clinical Research and Trials Unit Unit Registered Nurse**  
