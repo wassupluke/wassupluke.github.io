@@ -2,15 +2,15 @@
 
 # Luke Wass, BSN, RN, CCRN
 
-## About
+<!-- ## About
 
 Critical care nurse with seven years of ICU experience in high-acuity environments across the United States. Demonstrates a strong commitment to excellence in patient care, clinical education, quality control, workflow efficiency, and professional advancement through collaborative innovation. Actively pursuing advanced practice nursing with a focus on delivering safe, effective, efficient, evidence-based, and compassionate care at the highest level of clinical practice.
 
 ## Specialized in
 
-Care of critically ill patients from a wide range of surgical and medical specialties, including thoracic, vascular, orthopedic, plastics, urology, ENT, oral and maxillofacial, and interventional radiology procedures such as lytic therapy. Additional experience with cardiovascular surgery, neurosurgery, trauma, and complex medical cases.
+Care of critically ill patients from a wide range of surgical and medical specialties, including thoracic, vascular, orthopedic, plastics, urology, ENT, oral and maxillofacial, and interventional radiology procedures such as lytic therapy. Additional experience with cardiovascular surgery, neurosurgery, trauma, and complex medical cases. -->
 
-## Occupation
+## Work History
 
 `June 2026 - Present` **Cardiac Medical ICU Registered Nurse (staff) NT7AB**  
 *Mayo Clinic, St Marys Campus, Rochester, MN*
@@ -93,14 +93,6 @@ ACLS, BLS, CCRN, NIHSS, TNCC
 `2025` - Present **Editor in Chief** *CCRN Question Bank, StatPearls*
 
 > Ensure clinical accuracy, relevance, and alignment of CCRN questions with current exam standards. Review and revise question content for clarity and educational value. Write new high-yield items to address gaps and maintain comprehensive coverage of core critical care topics.
-
-<!-- `2025` **Repeatable Room Design workgroup** *Mayo Clinic, Rochester, MN*
-
-> Bringing bedside nursing insights and cutting-edge innovative ideas for building the future of Mayo Clinic's patient experience, specifically targeting inpatient room design.
-
-`2025` **Quality Committee** *Mayo Clinic, Rochester, MN*
-
-> Improving care plan and nursing shift note completion by implementing fast, accurate, patient-specific, and efficient note templates. -->
 
 ## Research interests
 
