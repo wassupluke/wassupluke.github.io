@@ -36,7 +36,7 @@ Care of critically ill patients from a wide range of surgical and medical specia
 - Delivered comprehensive care for primarily cardiovascular, neurosurgical, and trauma cases.  
 - Precepted new nurses and travelers; ensured safe and timely onboarding.   -->
 
-`Spring 2024` **ICU Nursing Clinical Adjunct Instructor**  
+`January – May 2024` **ICU Nursing Clinical Adjunct Instructor**  
 *St. Ambrose University – Nano Nagle Online School of Nursing*  
 
 <!-- - Provided ICU clinical instruction for LPN-to-RN students.  
