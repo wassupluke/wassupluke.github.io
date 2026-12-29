@@ -4,7 +4,7 @@
 
 <!-- ## About
 
-Critical care nurse with seven years of Intensive Care Unit (ICU) experience in high-acuity environments across the United States. Demonstrates a strong commitment to excellence in patient care, clinical education, quality control, workflow efficiency, and professional advancement through collaborative innovation. Actively pursuing advanced practice nursing with a focus on delivering safe, effective, efficient, evidence-based, and compassionate care at the highest level of clinical practice.
+Critical care nurse with seven years of Intensive Care Unit (ICU) experience in both large and small hospital settings across the United States. Demonstrates a strong commitment to excellence in patient care, clinical and continuing education, quality improvement, and workflow efficiency. Actively pursuing matriculation into a student registered nurse anesthetist (SRNA) role for career advancement to the certified registered nurse anesthetist (CRNA) role. Skilled in airway management, lab value interpretation and intervention......
 
 ## Specialized in
 
