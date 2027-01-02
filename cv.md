@@ -25,18 +25,18 @@
 ## Work History
 
 - RN – **Cardiac Medical Intensive Care Unit (ICU, NT7AB)** | June 2026 - Present | *Mayo Clinic – St Marys | Rochester, MN*  
-- RN – **Clinical Research and Trials Unit** | January 2026 - June 2026| *Mayo Clinic | Rochester, MN*  
-- RN – **Multi-Specialty Surgical ICU (SICU, PRN, MB7DE)** | March 2022 – June 2026 | *Mayo Clinic – Marys Campus | Rochester, MN*
+- RN – **Clinical Research and Trials Unit** | January 2026 - June 2026 | *Mayo Clinic | Rochester, MN*  
+- RN – **Multi-Specialty Surgical ICU (SICU, PRN, MB7DE)** | March 2022 – June 2026 | *Mayo Clinic – St Marys Campus | Rochester, MN*
 - RN – **SICU** | March 2024 – January 2025 | *Monument Health – Rapid City Regional Hospital | Rapid City, SD*  
 - Clinical Adjunct Instructor – **ICU Nursing** | January – May 2024 | *St. Ambrose University – Nano Nagle Online School of Nursing | Rapid City, SD*  
 - RN – **SICU** | July 2023 – February 2024 | *Monument Health – Rapid City Regional Hospital | Rapid City, SD*  
-- RN – **Medical ICU (MICU** | March 2023 – July 2023 | *MultiCare – Good Samaritan Hospital | Puyallup, WA*  
+- RN – **Medical ICU (MICU)** | March 2023 – July 2023 | *MultiCare – Good Samaritan Hospital | Puyallup, WA*  
 - RN – **MICU** | March 2022 – June 2022 | *Northern Light – Maine Coast Memorial Hospital | Ellsworth, ME*  
 - RN – **Multi-Specialty SICU** | July 2019 – March 2022 | *Mayo Clinic – St Marys Campus | Rochester, MN*  
 
 ## Education
 
-- **Graduate-Level Non-Degree Coursework** – University of Winona | Winona, MN | Fall 2026
+- **Graduate-Level Non-Degree Coursework** – Winona State University | Winona, MN | Fall 2026
 - **Bachelor of Science in Nursing** – University of Minnesota | Twin Cities, MN | 2016 - 2019
 - **Bachelor of Science in Health Sciences: Physiology** – University of Arizona College of Medicine | Tucson, AZ | 2012 - 2015
 - **Non-Degree Coursework** – Rochester Community and Technical College | Rochester, MN | 2010 - 2012, 2014, 2016
@@ -63,7 +63,7 @@ Summer Undergraduate Research Fellowship (SURF Program)
 
 **Under Dr. Joyner, Principal Investigator**
 
-> Studied the effect of inhibiting the carotid bodies in humans with dopamine on blood glucose regulation during prolonged exercise in Dr. Michael Joyner’s Human Integrative Physiology Laboratory. Gained technical skills by assisting with experimental setup for the project as well as setup for other studies. Read protocols and other information for the study and some of the others as well. Assisted with carrying out the studies, including manually recording specific study variables, monitoring and working with study equipment, and interacting with the subject and the others helping to run the study. Learned how to transfer data from the recording software to Excel for organization and analysis of the data. Learned how to generate statistical comparisons using two way repeated-measures ANOVA and paired t-tests. Attended weekly (or more frequently, depending on the week) seminars and grand rounds to sit in and learn about the growing research fields. Roughly 50 hours a week.
+> Anesthesiology research. Studied the effect of inhibiting the carotid bodies in humans with dopamine on blood glucose regulation during prolonged exercise in Dr. Michael Joyner’s Human Integrative Physiology Laboratory. Gained technical skills by assisting with experimental setup for the project as well as setup for other studies. Read protocols and other information for the study and some of the others as well. Assisted with carrying out the studies, including manually recording specific study variables, monitoring and working with study equipment, and interacting with the subject and the others helping to run the study. Learned how to transfer data from the recording software to Excel for organization and analysis of the data. Learned how to generate statistical comparisons using two way repeated-measures ANOVA and paired t-tests. Attended weekly (or more frequently, depending on the week) seminars and grand rounds to sit in and learn about the growing research fields. Roughly 50 hours a week.
 
 ## Publications
 
