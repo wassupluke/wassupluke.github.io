@@ -44,6 +44,7 @@ export interface MasonryProps {
   captions?: 'hover' | 'always' | 'none';
   parallax?: number;
   lightbox?: boolean;
+  initialOpenId?: string;
   draggable?: boolean;
   onItemClick?: (item: MasonryItem, index: number, event: ReactMouseEvent<HTMLElement>) => void;
   onReorder?: (items: MasonryItem[]) => void;
@@ -257,6 +258,7 @@ const Masonry = ({
   captions = 'hover',
   parallax = 0,
   lightbox = true,
+  initialOpenId,
   draggable = true,
   onItemClick,
   onReorder,
@@ -282,7 +284,7 @@ const Masonry = ({
   const [measured, setMeasured] = useState<Measured>({});
   const [ready, setReady] = useState(() => !items.some(needsMeasure));
   const [ghosts, setGhosts] = useState<Ghost[]>([]);
-  const [openId, setOpenId] = useState<string | null>(null);
+  const [openId, setOpenId] = useState<string | null>(initialOpenId ?? null);
   const [closing, setClosing] = useState(false);
 
   const settings = {

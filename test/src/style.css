@@ -136,22 +136,30 @@ a:hover { color: var(--road); }
 /* Projects, as a trailhead sign */
 .sign { padding: 4rem 0 4.5rem; background: var(--sign); color: var(--sign-text); }
 .sign h2 { padding: 0 var(--gutter) 1.5rem; }
-.sign .flowing-menu { height: auto; font-family: var(--display); }
-.sign .flowing-menu__item { flex: none; height: 6.25rem; }
-.sign .flowing-menu__link { padding: 0 var(--gutter); gap: 2.5rem; }
-.sign .flowing-menu__index { display: none; }
-.sign .flowing-menu[data-align='left'] .flowing-menu__link { grid-template-columns: auto minmax(0, 32rem); justify-content: space-between; }
-.sign .flowing-menu__label { font-size: clamp(1.6rem, 3.6vw, 3rem); font-weight: 700; letter-spacing: -0.01em; }
-.sign .flowing-menu__end { justify-self: stretch; }
-.sign .flowing-menu__meta { font: 400 1rem/1.45 var(--body); opacity: 0.85; }
-.sign .flowing-menu__part-text { font-weight: 700; letter-spacing: -0.01em; }
+.sign ul { margin: 0; padding: 0; list-style: none; }
+.sign li + li { border-top: 1px solid rgb(246 241 223 / 0.2); }
+.sign li a {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 32rem);
+  align-items: center;
+  gap: 0.4rem 2.5rem;
+  padding: 1.4rem var(--gutter);
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s;
+}
+.sign li a:is(:hover, :focus-visible) { background: var(--woodland); color: var(--ink); }
+.sign li a:focus-visible { outline-offset: -4px; }
+.sign strong { font: 700 clamp(1.6rem, 3.6vw, 3rem)/1.1 var(--display); }
 
 /* Highlights */
 .highlights { padding: 4.5rem var(--gutter) 5rem; }
 .highlights h2 { margin-bottom: 1.5rem; }
 .highlights .button { margin-top: 1.5rem; }
-.highlights .ag-panel { box-shadow: none; }
-.highlights .ag-panel__bar { display: none; }
+.photo-row { display: flex; gap: 8px; margin-bottom: 8px; }
+.photo-row a { flex: 1 1 0; min-width: 0; overflow: hidden; border-radius: 3px; }
+.photo-row img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+.photo-row a:hover img { transform: scale(1.03); }
 
 /* Inner pages */
 .page-head { position: relative; overflow: hidden; background: var(--woodland); }
@@ -200,14 +208,7 @@ footer p:first-child { font: 600 1.35rem/1.35 var(--display); }
   .waypoints li:nth-child(n + 3) a { left: auto; right: -9px; grid-template-columns: max-content 18px; }
   .waypoints li:nth-child(n + 3) a::before { grid-column: 2; }
   .waypoints li:nth-child(n + 3) strong { grid-area: 1 / 1; justify-self: end; }
-  .sign .flowing-menu__item { height: 8.5rem; }
-  .sign .flowing-menu[data-align='left'] .flowing-menu__link { grid-template-columns: 1fr; align-content: center; gap: 0.4rem; }
+  .sign li a { grid-template-columns: 1fr; }
   .page section { grid-template-columns: 1fr; }
   .page h2 { position: static; }
-}
-
-/* React Bits collapses the accordion on phones; keep the height so the open photo can expand */
-@media (max-width: 520px) {
-  .highlights .accordion-gallery { height: 36rem !important; }
-  .highlights .ag-panel { min-height: 0; }
 }

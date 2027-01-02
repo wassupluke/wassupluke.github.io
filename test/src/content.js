@@ -46,35 +46,17 @@ export const cv = toPage(cvMd);
 const home = parse(indexMd);
 export const blurb = home.querySelector('p:not(.tagline)').innerHTML;
 
-const PROJECT_PHOTOS = {
-  'Six Second STEMI': 'mayo-gonda-peace-plaza.jpg',
-  'Recipe Emailer': 'wine-corks-basket.jpg',
-  'Endurance Coaching': 'graceful-grit-road-signs.jpg',
-  'This Site': 'trail-sign-stonecoal.jpg',
-  'Claude Courses': 'footbridge-over-creek.jpg',
-  'AI Digest': 'alaska-peaks-aerial.jpg',
-  'ASV Bible Visualizer': 'antique-books-shelf.jpg'
-};
-
-export const projects = [...home.querySelectorAll('a.card')].map(card => {
-  const text = card.querySelector('h3').textContent;
-  return {
-    text,
-    link: card.getAttribute('href'),
-    meta: card.querySelector('p').textContent,
-    image: photo(PROJECT_PHOTOS[text] ?? 'teton-rainbow.jpg')
-  };
-});
-
-export const highlights = [...home.querySelectorAll('.photo-strip img')].map(img => ({
-  image: `/${img.getAttribute('src')}`,
-  label: img.alt,
-  alt: img.alt,
-  link: '#/gallery'
+export const projects = [...home.querySelectorAll('a.card')].map(card => ({
+  text: card.querySelector('h3').textContent,
+  link: card.getAttribute('href'),
+  meta: card.querySelector('p').textContent
 }));
 
-export const photos = [...parse(photographyMd).querySelectorAll('.gallery-item img')].map(img => {
+const toPhoto = img => {
   const file = img.getAttribute('src').split('/').pop();
   const [width, height] = __PHOTO_SIZES__[file] ?? [];
   return { id: file, img: photo(file), alt: img.alt, title: img.alt, width, height };
-});
+};
+
+export const photos = [...parse(photographyMd).querySelectorAll('.gallery-item img')].map(toPhoto);
+export const highlights = [...home.querySelectorAll('.photo-strip img')].map(toPhoto);
