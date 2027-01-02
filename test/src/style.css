@@ -1,0 +1,213 @@
+/* Palette and type borrowed from USGS topo maps and routed trail signs */
+:root {
+  --woodland: #d5e5c6;
+  --sheet: #f8fbf5;
+  --ink: #1c2b23;
+  --ink-soft: #4a5b51;
+  --contour: #9a5427;
+  --water: #17608a;
+  --road: #b92a25;
+  --sign: #4a3020;
+  --sign-text: #f6f1df;
+  --display: 'National Park Variable', 'National Park', sans-serif;
+  --body: 'Libre Franklin Variable', 'Libre Franklin', sans-serif;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--sheet);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--body);
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--display);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(3.25rem, 9vw, 8rem); font-weight: 800; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 700; }
+
+a { color: var(--water); text-underline-offset: 0.18em; }
+a:hover { color: var(--road); }
+:focus-visible { outline: 3px solid var(--road); outline-offset: 3px; }
+
+.button {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  background: var(--sign);
+  color: var(--sign-text);
+  font: 600 1.05rem/1.2 var(--display);
+  text-decoration: none;
+}
+.button:hover { background: var(--ink); color: var(--sign-text); }
+
+/* Header */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+  padding: 1rem var(--gutter);
+  background: var(--woodland);
+  font-family: var(--display);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.site-header a { padding: 0.35rem 0; color: var(--ink); text-decoration: none; }
+.site-header a:hover { color: var(--road); }
+.site-header [aria-current] { box-shadow: inset 0 -3px var(--road); }
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100svh - 4.2rem);
+  background: var(--woodland);
+}
+.hero-text {
+  display: grid;
+  grid-template-columns: auto minmax(18rem, 34rem);
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.25rem 3rem;
+  padding: 1.5rem var(--gutter) 0;
+}
+.hero-text p { margin: 0 0 0.9rem; }
+.map { position: relative; flex: 1; min-height: 26rem; overflow: hidden; }
+.map .topography-container { position: absolute; inset: 0; }
+
+.trail { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.trail path {
+  fill: none;
+  stroke: var(--road);
+  stroke-width: 3.5;
+  stroke-dasharray: 12 8;
+  vector-effect: non-scaling-stroke;
+}
+
+.waypoints { margin: 0; padding: 0; list-style: none; }
+.waypoints li { position: absolute; }
+.waypoints a {
+  position: absolute;
+  left: -9px;
+  top: -9px;
+  display: grid;
+  grid-template-columns: 18px max-content;
+  column-gap: 0.1rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.waypoints a::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border: 4px solid var(--road);
+  border-radius: 50%;
+  background: var(--sheet);
+}
+.waypoints a:hover::before { background: var(--road); }
+.waypoints strong, .waypoints span {
+  grid-column: 2;
+  justify-self: start;
+  padding: 0 0.5rem;
+  background: var(--sheet);
+}
+.waypoints strong { margin-top: 0.9rem; padding-top: 0.3rem; font: 700 1.5rem/1.15 var(--display); }
+.waypoints span { padding-bottom: 0.3rem; color: var(--ink-soft); font-size: 0.95rem; line-height: 1.3; }
+.waypoints a:hover strong { color: var(--road); }
+
+/* The page's one entrance: the trail is walked left to right */
+@media (prefers-reduced-motion: no-preference) {
+  .trail { animation: walk 2.4s 0.5s cubic-bezier(0.5, 0, 0.3, 1) both; }
+  .waypoints li { animation: arrive 0.35s calc(0.9s + var(--i) * 0.4s) both; }
+}
+@keyframes walk { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes arrive { from { opacity: 0; } }
+
+/* Projects, as a trailhead sign */
+.sign { padding: 4rem 0 4.5rem; background: var(--sign); color: var(--sign-text); }
+.sign h2 { padding: 0 var(--gutter) 1.5rem; }
+.sign .flowing-menu { height: auto; font-family: var(--display); }
+.sign .flowing-menu__item { flex: none; height: 6.25rem; }
+.sign .flowing-menu__link { padding: 0 var(--gutter); gap: 2.5rem; }
+.sign .flowing-menu__index { display: none; }
+.sign .flowing-menu[data-align='left'] .flowing-menu__link { grid-template-columns: auto minmax(0, 32rem); justify-content: space-between; }
+.sign .flowing-menu__label { font-size: clamp(1.6rem, 3.6vw, 3rem); font-weight: 700; letter-spacing: -0.01em; }
+.sign .flowing-menu__end { justify-self: stretch; }
+.sign .flowing-menu__meta { font: 400 1rem/1.45 var(--body); opacity: 0.85; }
+.sign .flowing-menu__part-text { font-weight: 700; letter-spacing: -0.01em; }
+
+/* Highlights */
+.highlights { padding: 4.5rem var(--gutter) 5rem; }
+.highlights h2 { margin-bottom: 1.5rem; }
+.highlights .button { margin-top: 1.5rem; }
+.highlights .ag-panel { box-shadow: none; }
+.highlights .ag-panel__bar { display: none; }
+
+/* Inner pages */
+.page-head { position: relative; overflow: hidden; background: var(--woodland); }
+.page-head .topography-container { position: absolute; inset: 0; opacity: 0.55; }
+.page-head > div:last-child { position: relative; padding: clamp(3rem, 9vw, 7rem) var(--gutter) 2rem; }
+.page-head h1 { max-width: 16ch; font-size: clamp(2.75rem, 7vw, 6rem); }
+.page-head .button { margin-top: 1.5rem; }
+
+.page { padding: 1rem var(--gutter) 5rem; }
+.page section {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1fr) minmax(0, 2.4fr);
+  gap: 1rem 3rem;
+  padding: 3rem 0;
+}
+.page section + section { border-top: 2px solid var(--woodland); }
+.page h2 { position: sticky; top: 1.5rem; align-self: start; color: var(--contour); }
+
+.prose { max-width: 44rem; overflow-wrap: break-word; }
+.prose > :first-child { margin-top: 0; }
+.prose > :last-child { margin-bottom: 0; }
+.prose h3 { margin: 2.2rem 0 0.4rem; font-size: 1.5rem; font-weight: 700; }
+.prose p { margin: 0 0 1.1rem; }
+.prose blockquote { margin: 0 0 1.5rem; padding: 0.9rem 1.2rem; background: var(--woodland); border-radius: 4px; }
+.prose blockquote p { margin: 0; }
+.prose code { display: block; color: var(--contour); font: 600 1rem/1.5 var(--display); }
+.prose table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.prose th, .prose td { padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--woodland); text-align: left; }
+.prose [align='right'] { text-align: right; }
+.intro { padding-top: 2rem; }
+
+.gallery { padding: 1.5rem var(--gutter) 5rem; }
+
+footer { padding: 3rem var(--gutter); background: var(--woodland); }
+footer p { max-width: 60ch; margin: 0 0 0.5rem; }
+footer p:first-child { font: 600 1.35rem/1.35 var(--display); }
+
+@media (max-width: 48rem) {
+  .hero-text { grid-template-columns: 1fr; }
+  .map { min-height: 30rem; }
+  .waypoints strong { font-size: 1.3rem; padding-bottom: 0.2rem; }
+  .waypoints span { display: none; }
+  .site-header { font-size: 1rem; }
+  .site-header nav { gap: 0 1.1rem; }
+  /* Right-hand stops read leftward so they stay on screen */
+  .waypoints li:nth-child(n + 3) a { left: auto; right: -9px; grid-template-columns: max-content 18px; }
+  .waypoints li:nth-child(n + 3) a::before { grid-column: 2; }
+  .waypoints li:nth-child(n + 3) strong { grid-area: 1 / 1; justify-self: end; }
+  .sign .flowing-menu__item { height: 8.5rem; }
+  .sign .flowing-menu[data-align='left'] .flowing-menu__link { grid-template-columns: 1fr; align-content: center; gap: 0.4rem; }
+  .page section { grid-template-columns: 1fr; }
+  .page h2 { position: static; }
+}
+
+/* React Bits collapses the accordion on phones; keep the height so the open photo can expand */
+@media (max-width: 520px) {
+  .highlights .accordion-gallery { height: 36rem !important; }
+  .highlights .ag-panel { min-height: 0; }
+}

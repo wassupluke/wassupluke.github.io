@@ -1,3 +1,5 @@
 .venv
 venv
 /*.html
+/test/node_modules
+/test/dist

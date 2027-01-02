@@ -23,6 +23,8 @@ Personal portfolio/website hosted on GitHub Pages. Content is authored in Markdo
 - **Styles:** `styles/default.css`, `styles/cv.css`.
 - **JS:** `static/js/nav.js` — responsive hamburger nav toggle.
 
+- **Test redesign (`test/`):** Vite + React app using [React Bits](https://github.com/DavidHDev/react-bits) components (copied into `test/src/react-bits/`), published at `/test/`. Reads its copy from the root `.md` files; CI builds it. Preview with `cd test && npm ci && npm run build`.
+
 ## Key Conventions
 
 - To add a new page: create `newpage.md`, add a link in `templates/navbar.html`, and push (run the converter locally only to preview).
